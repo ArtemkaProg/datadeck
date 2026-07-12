@@ -61,7 +61,7 @@ class FlameFactory(CreatureFactory):
         return Flameling("Flameling", "Fire")
     
     def create_evolved(self) -> Pyrodon:
-        return Pyrodon("Pyrodon", "Fire")
+        return Pyrodon("Pyrodon", "Fire/Flying")
     
 
 class AquaFactory(CreatureFactory):
